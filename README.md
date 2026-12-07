@@ -2,4 +2,4 @@
 AI-powered open-world Python game
 Install python
 Run Install_Dependencies.bat
-Rub Start_Game.vbs
+Run Start_Game.vbs
